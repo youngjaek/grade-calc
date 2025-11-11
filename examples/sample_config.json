@@ -1,0 +1,56 @@
+{
+  "categories": [
+    {
+      "name": "Quizzes",
+      "weight": 20,
+      "average_mode": "items",
+      "drop_lowest": 2,
+      "out_of": 10,
+      "items_done": [9, 10, 8, 6, 10, 9],
+      "items_future": [10, 10, 9]
+    },
+    {
+      "name": "Homework",
+      "weight": 15,
+      "average_mode": "items",
+      "drop_lowest": 1,
+      "out_of": 100,
+      "items_done": [100, 95, 100, 90, 98],
+      "items_future": [100, 100]
+    },
+    {
+      "name": "Midterm 1",
+      "weight": 20,
+      "average_mode": "items",
+      "drop_lowest": 0,
+      "out_of": 100,
+      "items_done": [88],
+      "items_future": []
+    },
+    {
+      "name": "Midterm 2",
+      "weight": 20,
+      "average_mode": "items",
+      "drop_lowest": 0,
+      "out_of": 100,
+      "items_done": [],
+      "items_future": [90]
+    },
+    {
+      "name": "Final",
+      "weight": 25,
+      "average_mode": "items",
+      "drop_lowest": 0,
+      "out_of": 100,
+      "items_done": [],
+      "items_future": []
+    }
+  ],
+  "replacement_rules": [
+    {
+      "type": "replace_lower_of",
+      "from": ["Midterm 1", "Midterm 2"],
+      "with": "Final"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+personal_configs/
+examples/class_config_example_jesse.json
+examples/stat410.json
+prev/

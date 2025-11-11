@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "name": "Labs",
+      "weight": 15,
+      "average_mode": "items",
+      "drop_lowest": 1,
+      "out_of": 10,
+      "items_done": [
+        10,
+        9,
+        8
+      ],
+      "items_future": [
+        10,
+        10
+      ]
+    },
+    {
+      "name": "Projects",
+      "weight": 35,
+      "average_mode": "points",
+      "drop_lowest": 0,
+      "out_of": null,
+      "items_done": [
+        "85/100",
+        "92/100"
+      ],
+      "items_future": [
+        "180/200"
+      ]
+    },
+    {
+      "name": "Midterm",
+      "weight": 20,
+      "average_mode": "items",
+      "drop_lowest": 0,
+      "out_of": 100,
+      "items_done": [
+        87
+      ],
+      "items_future": []
+    },
+    {
+      "name": "Final",
+      "weight": 30,
+      "average_mode": "items",
+      "drop_lowest": 0,
+      "out_of": 100,
+      "items_done": [],
+      "items_future": [
+        90
+      ]
+    }
+  ],
+  "replacement_rules": []
+}
